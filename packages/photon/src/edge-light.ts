@@ -3,5 +3,5 @@ import { initPhoton } from './photon';
 
 initPhoton.sync({ module: photonWasmModule });
 
-export * from './lib/photon_rs';
+export * from './photon';
 export { photonWasmModule };
