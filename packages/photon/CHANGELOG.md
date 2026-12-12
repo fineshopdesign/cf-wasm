@@ -1,5 +1,11 @@
 # @cf-wasm/photon
 
+## 0.4.1
+
+### Patch Changes
+
+- [#104](https://github.com/cf-wasm/cf-wasm/pull/104) [`3333538`](https://github.com/cf-wasm/cf-wasm/commit/3333538e1d5a0b318461d923505d60ca869ca594) Thanks [@kumardeo](https://github.com/kumardeo)! - fix: export `initPhoton` from `edge-light` submodule
+
 ## 0.4.0
 
 ### Minor Changes
