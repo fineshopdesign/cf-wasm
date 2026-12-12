@@ -13,14 +13,14 @@
     "name": "Wilson Lin",
     "email": "code@wilsonl.in"
   },
-  "homepage": "https://github.com/fineshopdesign/cf-wasm/tree/main/packages/minify-html#readme",
+  "homepage": "https://github.com/cf-wasm/cf-wasm/tree/main/packages/minify-html#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/fineshopdesign/cf-wasm",
+    "url": "https://github.com/cf-wasm/cf-wasm",
     "directory": "packages/minify-html"
   },
   "bugs": {
-    "url": "https://github.com/fineshopdesign/cf-wasm/issues"
+    "url": "https://github.com/cf-wasm/cf-wasm/issues"
   },
   "publishConfig": {
     "access": "public",

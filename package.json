@@ -7,7 +7,7 @@
     "email": "deo@fineshopdesign.com",
     "url": "https://github.com/kumardeo"
   },
-  "homepage": "https://github.com/fineshopdesign/cf-wasm",
+  "homepage": "https://github.com/cf-wasm/cf-wasm",
   "devEngines": {
     "packageManager": {
       "name": "pnpm",

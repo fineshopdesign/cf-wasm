@@ -9,14 +9,14 @@
     "email": "deo@fineshopdesign.com",
     "url": "https://github.com/kumardeo"
   },
-  "homepage": "https://github.com/fineshopdesign/cf-wasm/tree/main/packages/plugins#readme",
+  "homepage": "https://github.com/cf-wasm/cf-wasm/tree/main/packages/plugins#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/fineshopdesign/cf-wasm",
+    "url": "https://github.com/cf-wasm/cf-wasm",
     "directory": "packages/plugins"
   },
   "bugs": {
-    "url": "https://github.com/fineshopdesign/cf-wasm/issues"
+    "url": "https://github.com/cf-wasm/cf-wasm/issues"
   },
   "publishConfig": {
     "access": "public",

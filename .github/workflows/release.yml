@@ -30,7 +30,7 @@ jobs:
       id-token: write
       pull-requests: write
     if: |
-      ${{ github.repository_owner == 'fineshopdesign' && !cancelled() && (success() || failure() || needs.test.result == 'skipped') }}
+      ${{ github.repository_owner == 'cf-wasm' && !cancelled() && (success() || failure() || needs.test.result == 'skipped') }}
     steps:
       - name: Checkout repo
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
